@@ -11,7 +11,7 @@ Ce dépôt ne contient que les versions publiées (l'APK). Le code source est pr
 1. Sur la box Android TV, installez **Downloader** (by AFTVnews) depuis le Play Store.
 2. Autorisez Downloader à installer des applications : Paramètres → Applications → Accès spécial → Installer des
    applis inconnues → Downloader → Autoriser (le chemin varie selon la box).
-3. Dans Downloader, tapez cette adresse :
+3. Dans Downloader, tapez le code **3128618**, ou cette adresse :
 
    ```text
    https://github.com/colinBranca/canapero-releases/releases/latest/download/canapero.apk
@@ -21,7 +21,7 @@ Ce dépôt ne contient que les versions publiées (l'APK). Le code source est pr
 
 ## Mettre à jour
 
-Refaites l'étape 3 : l'adresse donne toujours la dernière version. La mise à jour s'installe par-dessus et garde vos
+Refaites l'étape 3 : le code et l'adresse donne toujours la dernière version. La mise à jour s'installe par-dessus et garde vos
 données (historique, Ma liste, favoris, connexion).
 
 Les nouveautés de chaque version sont dans les [Releases](https://github.com/colinBranca/canapero-releases/releases).
